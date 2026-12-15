@@ -1,37 +1,44 @@
-# سلام! من امیرعلی کریمی هستم 👋
-### Hi there, I'm Amirali Karimi
+# سلام، من امیرعلی کریمی هستم 👋
+### Hi, I'm Amirali Karimi
 
-توسعه‌دهنده وب و علاقه‌مند به دنیای الکترونیک و سیستم‌های نهفته.  
-Web Developer & Electronics Enthusiast | Creator of [Electrok](https://electrok.ir)
+توسعه‌دهنده وب و علاقه‌مند به الکترونیک، فناوری‌های ابری و سیستم‌عامل‌ها.  
+در پروژه‌هایم از وب‌سایت‌های فروشگاهی تا ابزارهای مبتنی بر Cloudflare کار می‌کنم و هم‌زمان روی ایده‌ها و تجربه‌های تازه در زمینه سیستم‌عامل‌های موبایلی تمرکز دارم.
 
----
-
-### 💻 درباره من | About Me
-
-- 🔭 در حال توسعه مینی‌اپ‌ها، افزونه‌ها و سیستم‌های توزیع‌شده با **Cloudflare Workers**.
-- 🛠 توسعه‌دهنده سیستم‌عامل و علاقه‌مند به برنامه‌نویسی سطح پایین (Low-Level Programming & OS Dev).
-- ⚡ موسس و توسعه‌دهنده پروژه **[الکتروک (Electrok)](https://electrok.ir)** — مرجع و فروشگاه قطعات و ماژول‌های الکترونیک.
-- 📐 دانش‌آموز رشته ریاضی‌فیزیک با اشتیاق عمیق به حل مسئله، منطق و مهندسی سخت‌افزار.
+**Web developer and electronics enthusiast** interested in cloud technologies and operating systems. I work on projects ranging from e-commerce websites to Cloudflare-powered tools, while exploring ideas and technologies for mobile operating systems.
 
 ---
 
-### 🛠 مهارت‌ها و ابزارها | Tech Stack & Tools
+## 🛠 مهارت‌ها و ابزارها | Skills & Tools
 
-- **Languages & Frameworks:** JavaScript, TypeScript, HTML5/CSS3, Python, C/C++
-- **Web & Backend:** WordPress/WooCommerce Development, REST APIs, Cloudflare Workers
-- **Hardware & Electronics:** Arduino, Microcontrollers, Circuit Design, IoT Projects
-- **Platforms & Tools:** Git/GitHub, Linux, Cloudflare
+- **وب:** HTML، CSS و JavaScript
+- **وب‌سایت و فروشگاه اینترنتی:** WordPress و WooCommerce
+- **فناوری‌های ابری:** Cloudflare و Cloudflare Workers
+- **سیستم‌عامل و محیط توسعه:** Debian و QEMU
+- **معماری و پلتفرم‌های مرتبط با ekOS:** AArch64 / ARMv8، Plasma Mobile و Waydroid
+
+---
+
+## 🚀 پروژه‌ها | Projects
+
+### ekOS
+یک پروژه‌ی سیستم‌عامل موبایلی با تمرکز بر معماری **AArch64 / ARMv8**. این پروژه در محیط **QEMU** آزمایش می‌شود و فناوری‌ها و محیط‌های مرتبط با آن شامل **Debian، Plasma Mobile و Waydroid** هستند.
+
+**A mobile operating system project focused on the AArch64 / ARMv8 architecture. It is tested in QEMU and is associated with Debian, Plasma Mobile, and Waydroid.**
+
+### Electrok | الکتروک
+فعالیت در حوزه‌ی الکترونیک و قطعات و ماژول‌های الکترونیکی.
+
+**An electronics-focused project for components and modules.**
 
 ---
 
-### 🌐 ارتباط با من | Connect with Me
+## 🌐 لینک‌ها | Connect
 
-- 💼 **LinkedIn:** [Amirali Karimi](https://www.linkedin.com/in/amiralikarimi-dev)
-- 📝 **Virgool:** [امیرعلی کریمی در ویرگول](https://virgool.io/@amirali_karimi)
-- 🌐 **Website:** [Electrok.ir](https://electrok.ir)
-- 📧 **Email:** `amirali93213@gmail.com`
+- **GitHub:** [amirali93213-ui](https://github.com/amirali93213-ui)
+- **LinkedIn:** [Amirali Karimi](https://www.linkedin.com/in/amiralikarimi-dev)
+- **Website:** [electrok.ir](https://electrok.ir)
 
 ---
-<p align="center">
-  <i>"همیشه در حال یادگیری، کد زدن و ساختن چیزهای نو."</i>
-</p>
+
+> همیشه در حال یادگیری، ساختن و تبدیل ایده‌ها به پروژه‌های واقعی هستم.  
+> **Always learning, building, and turning ideas into real projects.**
